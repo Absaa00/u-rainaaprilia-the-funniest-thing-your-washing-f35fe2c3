@@ -1,0 +1,6 @@
+# washing-machine one-liner — local outputs and editor leftovers
+/output/
+__pycache__/
+*.pyc
+.DS_Store
+*.bak
